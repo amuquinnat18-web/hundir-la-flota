@@ -114,8 +114,4 @@ public class Barco {
                 Util.RESET);
     }
 
-    public static void main(String[] args) {
-        Barco b1 = new Barco();
-        System.out.println(b1);
-    }
 }
